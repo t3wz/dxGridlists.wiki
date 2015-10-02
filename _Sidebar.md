@@ -17,3 +17,4 @@
 
 ## Other:
 * [[Home]]
+* [[Example:Scoreboard]]
