@@ -2,7 +2,7 @@
 
 This function creates a new dx-gridlist.
 
-> **You must pass dxGridlist as self**
+> **You must pass dxGrid as self**
 
 ### Syntax:
 
