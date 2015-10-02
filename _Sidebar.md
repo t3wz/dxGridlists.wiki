@@ -2,6 +2,7 @@
 
 * [[Create]]
 * [[Destroy]]
+* [[SetVisible]]
 * [[AddColumn]]
 * [[RemoveColumn]]
 * [[GetColumnCount]]
