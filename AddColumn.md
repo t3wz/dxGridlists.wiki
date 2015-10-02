@@ -1,0 +1,18 @@
+# AddColumn
+
+This function creates columns in gridlists.
+
+### Syntax:
+
+```lua
+int Gridlist:AddColumn ( string title, int width )
+```
+
+### Required Arguments
+
+* **title:** title of the column
+* **width:** Column width, note that you can't pass the gridlist width with columns.
+
+### Returns
+
+Returns the **column id** if it was created, false otherwise.
