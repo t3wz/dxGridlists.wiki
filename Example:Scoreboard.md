@@ -22,7 +22,7 @@ function toggleScoreboard ( _, state )
 
 		-- Add all players to the gridlist
 		for _, v in ipairs ( getElementsByType ( "player" ) ) do
-			local item = gridlist:AddItem ( 1, getPlayerName ( v ) );
+			gridlist:AddItem ( 1, getPlayerName ( v ) );
 			gridlist:AddItem ( 2, tostring( getPlayerPing ( v ) ) );
 		end
 	elseif state == "up" then -- player released the button
