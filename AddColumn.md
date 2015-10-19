@@ -1,5 +1,7 @@
 # AddColumn
 
+> The column width **MUST** be passed as an **absolute coordinate**, and **not as a relative** like the CEGUI's columns.
+
 This function creates columns in gridlists.
 
 ### Syntax:
