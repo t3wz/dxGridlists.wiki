@@ -18,3 +18,11 @@ int Gridlist:AddColumn ( string title, int width )
 ### Returns
 
 Returns the **column id** if it was created, false otherwise.
+
+### Example
+
+```lua
+gridlist = dxGrid:Create(460, 276, 446, 251, false);
+gridlist:AddColumn("Name", 300);
+gridlist:AddColumn("Text", 146);
+```
