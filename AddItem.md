@@ -5,7 +5,7 @@ Similar to guiGridListAddRow + guiGridListSetItemText this function allows you t
 ### Syntax:
 
 ```lua
-int Gridlist:AddItem ( int columnIndex, string title[, mixed data ] )
+int Gridlist:AddItem ( int columnIndex, string title[, mixed data, int red, int green, int blue ] )
 ```
 
 ### Required Arguments
@@ -16,6 +16,9 @@ int Gridlist:AddItem ( int columnIndex, string title[, mixed data ] )
 ### Optional Arguments
 
 * **data:** The data you wish to set to the item.
+* **red:** The amount of red in the color (0-255).
+* **green:** The amount of green in the color (0-255).
+* **blue:** The amount of blue in the color (0-255).
 
 ### Returns
 
